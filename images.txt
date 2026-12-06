@@ -11,3 +11,4 @@ gotson/komga:latest
 nextcloud/all-in-one:latest
 jeessy/ddns-go:latest
 deluan/navidrome:latest
+
